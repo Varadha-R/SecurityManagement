@@ -240,7 +240,7 @@ const SecurityDashboard = () => {
                 </div>
                 <div>
                   <h1 className="display-6 fw-bold text-gradient mb-0">
-                    Secure Gateway Payments Login It is Updated
+                    Login Dashboard
                   </h1>
                   <p className="text-muted small mb-0">
                     <Sparkles size={14} className="me-1 text-primary" />
